@@ -1,78 +1,56 @@
 # Notes App
 
-A full-stack Notes Application built using React, Node.js, Express, and MongoDB.
+A simple full-stack notes application built to practice React, Node.js, Express, and MongoDB.
 
-## Features
+This project was created while learning backend development and connecting a React frontend with a Node.js API.
 
-* Create Notes
-* View All Notes
-* Delete Notes
-* REST API Integration
-* MongoDB Database Storage
+## What it can do
+
+* Create a note
+* View all notes
+* Delete a note
 
 ## Tech Stack
 
-### Frontend
-
 * React
-* Vite
-* Fetch API
-
-### Backend
-
 * Node.js
-* Express.js
+* Express
 * MongoDB
 * Mongoose
 
-## API Endpoints
+## Why I built this
 
-### Get All Notes
+After learning Express, MongoDB, and basic authentication, I wanted to build something from scratch to better understand CRUD operations and API integration.
 
-GET /notes
+This project helped me practice:
 
-### Create Note
+* REST APIs
+* MongoDB queries
+* React state management
+* Fetch API
+* Full-stack integration
 
-POST /notes
+## Running the project
 
-Request Body:
+Backend:
 
-{
-"title": "My Note",
-"content": "This is a note"
-}
-
-### Delete Note
-
-DELETE /notes/:id
-
-## Installation
-
-### Clone Repository
-
-git clone <repository-url>
-
-### Backend Setup
-
+```bash
 npm install
-
 npm start
+```
 
-### Frontend Setup
+Frontend:
 
+```bash
 cd frontend
-
 npm install
-
 npm run dev
+```
 
 ## Future Improvements
 
-* Update/Edit Notes
-* Authentication
-* Search Notes
-* Categories and Tags
+* Edit notes
+* Search notes
+* User authentication
+* Categories and tags
 
-## Author
-
-Sukriti Srivastava
